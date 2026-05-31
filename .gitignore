@@ -1,0 +1,14 @@
+# Python virtual env & caches
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/history.json
+backend/.env
+.env
+
+# NodeJS dependencies & build output
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+.DS_Store
+Thumbs.db
