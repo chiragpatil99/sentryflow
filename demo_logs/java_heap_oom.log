@@ -1,0 +1,15 @@
+2026-05-29T11:45:00.001Z INFO [main] Starting ReportGeneratorApplication using Java 17.0.5
+2026-05-29T11:45:30.412Z INFO [pool-1-thread-2] Processing report ID 40562 (Size: 1.2 GB XML raw payload)
+2026-05-29T11:46:12.890Z DEBUG [pool-1-thread-2] Parsing XML elements into memory objects
+2026-05-29T11:47:05.112Z WARN [GC-Daemon] GC (Allocation Failure) PSYoungGen: 524288K->524200K(611840K), 1.4502120 secs
+2026-05-29T11:47:45.311Z WARN [GC-Daemon] GC (Monitor Overhead) Heap is 98.4% full. Spent 98% of last 2 minutes performing GC.
+2026-05-29T11:47:50.002Z FATAL [pool-1-thread-2] Uncaught exception in thread pool-1-thread-2
+java.lang.OutOfMemoryError: Java heap space
+	at java.base/java.util.Arrays.copyOf(Arrays.java:3537)
+	at java.base/java.io.ByteArrayOutputStream.ensureCapacity(ByteArrayOutputStream.java:100)
+	at java.base/java.io.ByteArrayOutputStream.write(ByteArrayOutputStream.java:153)
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.writeString(UTF8JsonGenerator.java:515)
+	at com.fasterxml.jackson.databind.ser.std.StringSerializer.serialize(StringSerializer.java:41)
+	at com.fasterxml.jackson.databind.ser.BeanPropertyWriter.serializeAsField(BeanPropertyWriter.java:728)
+	at com.fasterxml.jackson.databind.ser.std.BeanSerializerBase.serializeFields(BeanSerializerBase.java:774)
+2026-05-29T11:47:50.005Z INFO [main] Container report-generator received SIGTERM. Initiating shutdown sequence.

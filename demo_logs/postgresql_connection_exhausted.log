@@ -1,0 +1,19 @@
+2026-05-29T10:00:00.123Z INFO [api-gateway] Request received GET /api/v1/users/profile
+2026-05-29T10:00:00.125Z DEBUG [user-service] Fetching profile for user_id=982347
+2026-05-29T10:00:00.412Z INFO [api-gateway] Request received GET /api/v1/products/list
+2026-05-29T10:00:01.002Z WARN [user-service] Database connection acquisition took 879ms (warning threshold: 500ms)
+2026-05-29T10:00:02.155Z ERROR [user-service] Connection timeout: Could not acquire connection from database pool after 2000ms. Active connections: 50/50, Idle: 0.
+2026-05-29T10:00:02.157Z ERROR [user-service] org.postgresql.util.PSQLException: FATAL: remaining connection slots are reserved for non-replication superuser connections
+	at org.postgresql.core.v3.ConnectionFactoryImpl.openConnectionImpl(ConnectionFactoryImpl.java:313)
+	at org.postgresql.core.ConnectionFactory.openConnection(ConnectionFactory.java:51)
+	at org.postgresql.jdbc.PgConnection.<init>(PgConnection.java:240)
+	at org.postgresql.Driver.makeConnection(Driver.java:478)
+	at org.postgresql.Driver.connect(Driver.java:277)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:138)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:364)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:206)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:476)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:561)
+2026-05-29T10:00:02.160Z WARN [api-gateway] Service user-service returned status code 500 Internal Server Error
+2026-05-29T10:00:02.502Z ERROR [product-service] Database pool exhaustion suspected. Request failed.
+2026-05-29T10:00:03.111Z FATAL [user-service] Health check failed. Database is unreachable.

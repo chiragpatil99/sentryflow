@@ -1,0 +1,7 @@
+2026-05-29T12:30:10.010Z [notice] 14#14: *5623 client 192.168.1.50 closed keepalive connection
+2026-05-29T12:30:15.550Z [error] 14#14: *5624 upstream timed out (110: Connection timed out) while reading response header from upstream, client: 192.168.1.102, server: api.production.internal, request: "POST /v1/checkout HTTP/2.0", upstream: "http://10.0.4.15:8080/v1/checkout", host: "api.production.internal"
+2026-05-29T12:30:15.551Z [info] 14#14: *5624 client sent bad or expired SSL session ID
+2026-05-29T12:30:17.100Z [error] 14#14: *5625 no live upstreams while connecting to upstream, client: 192.168.1.103, server: api.production.internal, request: "GET /v1/cart HTTP/2.0", upstream: "http://backend_nodes/v1/cart", host: "api.production.internal"
+2026-05-29T12:30:18.232Z [warn] 14#14: *5626 upstream server temporarily disabled: 10.0.4.15:8080 while connecting to upstream
+2026-05-29T12:30:20.001Z [error] 14#14: *5627 upstream timed out (110: Connection timed out) while connecting to upstream, client: 192.168.1.105, server: api.production.internal, request: "POST /v1/checkout HTTP/2.0", upstream: "http://10.0.4.16:8080/v1/checkout", host: "api.production.internal"
+2026-05-29T12:30:21.050Z [error] 14#14: *5628 no live upstreams while connecting to upstream, client: 192.168.1.108, server: api.production.internal, request: "GET /v1/items HTTP/2.0", upstream: "http://backend_nodes/v1/items", host: "api.production.internal"
